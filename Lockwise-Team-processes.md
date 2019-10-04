@@ -59,6 +59,6 @@ IF a defect is found:
 
 
 ## Templates
-- We've created templates for new issues with instruction on how to fill them out based on their request/nature [here](https://github.com/mozilla-mobile/fenix/issues/new/choose)
+- We've created templates for new issues with instruction on how to fill them out based on their request/nature [here](https://github.com/mozilla-lockwise/lockwise-android/issues/new/choose)
 
 More details in [link to Process Doc & Flowchart](https://docs.google.com/document/d/1w_6G4uCfQjyBh0ilQZKz3G-0IvBhzExlg80kaJrBA3c/)
