@@ -1,18 +1,3 @@
-# Lockwise Triage
-
-## Process
-
-### Phase 1
-
-
-### Phase 2
-
-## How do we triage an issue?
-
-### Is the issue a feature request?
-
-### Is the issue a bug?
-
 ## Labels we use
 ### Type
 We want to categorize the issue
