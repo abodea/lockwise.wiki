@@ -1,1 +1,1 @@
-![](https://www.bleepstatic.com/content/hl-images/2019/05/20/firefox-lockwise.jpg)
+![](https://d2.alternativeto.net/dist/icons/lockwise_149105.png?width=200&height=200&mode=crop&upscale=false)
