@@ -46,6 +46,13 @@ IF a user story has a UX component that needs review, when it is ready for revie
     We will also go through UX review during Sprint Demos. 
 
 ## QA
+For new Lockwise version that needs to be tested:
+* When a new version is ready for testing a PI request is created and sent to the QA team.
+* QA will respond to the email and update the PI request accordingly.
+* In case there will be more days needed for testing, QA will inform the Lockwise team.
+* After the testing is done, QA will send the Sign-OFF(important: as a replay to the first email from dev team) and also update the PI request by closing with a small comment informing that the PI-request was sent.
+
+Labels story:
 * Engineers will label stories as “QA needed” when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
 * QA will review the ticket and determine whether it can be manually tested. If no QA is needed, QA will close the ticket and move it to the ‘Done’ column.
 
