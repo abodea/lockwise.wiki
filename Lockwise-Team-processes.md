@@ -28,11 +28,11 @@ TBD
 TBD
 ## During Sprint
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
-* IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
+* IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “needs-design”, and will @mention the designer in the user story.
 * When a PR has been merged in, the Merger will add the Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
 * Engineers will label stories as “QA needed” when the ticket is ready to be tested.
 * QA will label the story as “QA verified” and close the ticket (which will move it to the “Done” column).
-* If a ticket becomes blocked, engineers will label it “waiting” and remove the “in progress” label if applicable, and move it to the "waiting" column.
+* If a ticket becomes blocked, engineers will label it “waiting” and remove the “in progress” label if applicable, and move it to the "waiting" column.  -- HERE WE DON'T HAVE THE "waiting" label TBD if you agree to create it for this story.
 * Engineers will remove the “waiting” label and re-apply the appropriate label (“in progress,” “QA needed”).
 
 ## UX Review
@@ -43,7 +43,7 @@ IF a user story has a UX component that needs review, when it is ready for revie
 
     UX designer reviews the component (consider hopping on a call to work through minor changes). Communication is key to here between designer and engineer in how they want to go through edits.
 
-    We will also go through UX review during Sprint Demos.
+    We will also go through UX review during Sprint Demos. 
 
 ## QA
 * Engineers will label stories as “QA needed” when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
