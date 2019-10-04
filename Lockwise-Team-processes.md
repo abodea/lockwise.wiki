@@ -1,6 +1,6 @@
 
 ## Communication channels
-We have a variety of communication channels for internal dev, and best practices are [documented here](https://docs.google.com/document/d/1Qr-uVqbTO9mGGCvF1IW0s0OM2Cdkr2UYwCzrIzqVdnA/edit#).
+We have a variety of communication channels for internal dev, and best practices are [documented here](https://docs.google.com/document/d/1oxz2lDkJfjC3Ewr3RbCctrcPz496urvHkDLORfdQMj0/edit#).
 
 ## Creating Features
 See [Feature Workflow](https://github.com/mozilla-mobile/fenix/wiki/Feature-Workflow)
