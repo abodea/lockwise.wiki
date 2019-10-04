@@ -3,7 +3,7 @@
 We have a variety of communication channels for internal dev, and best practices are [documented here](https://docs.google.com/document/d/1oxz2lDkJfjC3Ewr3RbCctrcPz496urvHkDLORfdQMj0/edit#).
 
 ## Creating Features
-See [Feature Workflow](https://github.com/mozilla-mobile/fenix/wiki/Feature-Workflow)
+See [Feature Workflow]()
 
 ## Design Feasibility
 Who: Design lead, designer, engineering lead, engineer, product lead, product manager
