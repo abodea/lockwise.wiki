@@ -2,7 +2,7 @@
 ## Communication channels
 We have a variety of communication channels for internal dev, and best practices are [documented here](https://docs.google.com/document/d/1oxz2lDkJfjC3Ewr3RbCctrcPz496urvHkDLORfdQMj0/edit#).
 
-## During Sprint  - Need review!
+## During Sprint  - Needs review!
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
 * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “needs-design”, and will @mention the designer in the user story.
 * When a PR has been merged in, the Merger will add the Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
