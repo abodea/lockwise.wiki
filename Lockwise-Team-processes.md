@@ -5,27 +5,6 @@ We have a variety of communication channels for internal dev, and best practices
 ## Creating Features
 See [Feature Workflow]()
 
-## Design Feasibility
-Who: Design lead, designer, engineering lead, engineer, product lead, product manager
-Purpose: meet any time we start design for a new feature (esp large ones) to discuss:
-TBD
-Design Handoff 
-Who: designer, engineer, product manager, QA lead
-Purpose: before engineering sprint for a feature starts to discuss:
-TBD
-
-## Triage
-TBD
-
-## Sprint Planning
-### Sprint pre-planning:
-TBD
-
-### During Sprint Planning:
-TBD
-
-## Backlog Grooming
-TBD
 ## During Sprint  - To be confirmed!
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
 * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “needs-design”, and will @mention the designer in the user story.
