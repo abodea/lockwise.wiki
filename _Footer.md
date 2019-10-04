@@ -1,1 +1,1 @@
-![](https://d2.alternativeto.net/dist/icons/lockwise_149105.png?width=200&height=200&mode=crop&upscale=false)
+![](http://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/opendesign/files/2019/05/lockwise-vertical.png)
