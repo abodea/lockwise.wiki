@@ -26,7 +26,7 @@ TBD
 
 ## Backlog Grooming
 TBD
-## During Sprint
+## During Sprint  - To be confirmed!
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
 * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “needs-design”, and will @mention the designer in the user story.
 * When a PR has been merged in, the Merger will add the Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
@@ -35,7 +35,7 @@ TBD
 * If a ticket becomes blocked, engineers will label it “waiting” and remove the “in progress” label if applicable, and move it to the "waiting" column.  -- HERE WE DON'T HAVE THE "waiting" label TBD if you agree to create it for this story.
 * Engineers will remove the “waiting” label and re-apply the appropriate label (“in progress,” “QA needed”).
 
-## UX Review
+## UX Review - To be confirmed! 
 IF a user story has a UX component that needs review, when it is ready for review: 
 *Consider hopping on a call to do a ‘desk check’ with the Designer*
 * Engineer will add a gif/screenshot/apk (as applicable to the issue)
