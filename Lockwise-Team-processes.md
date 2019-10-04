@@ -8,40 +8,24 @@ See [Feature Workflow](https://github.com/mozilla-mobile/fenix/wiki/Feature-Work
 ## Design Feasibility
 Who: Design lead, designer, engineering lead, engineer, product lead, product manager
 Purpose: meet any time we start design for a new feature (esp large ones) to discuss:
-* Overall concept and user goals
-* Where the feature fits within the Fenix system
-* Any existing technical constraints or dependencies (on Android OS, or other Firefox Mobile teams like GV or A-C)
-* Alignment on user stories
-
+TBD
 Design Handoff 
 Who: designer, engineer, product manager, QA lead
 Purpose: before engineering sprint for a feature starts to discuss:
-* Overall purpose of feature and how it relates to or interacts with existing features
-* Discuss expectations for functionality
-* Discuss visual and interactive design elements
-* Negotiate scope and discuss changes if tasks are too large for a single sprint
+TBD
 
 ## Triage
-* During Triage meetings, review all new issues (bugs and enhancement requests) to determine whether they should be addressed in MVP or added to backlog:
-* Add priority (P1/P2 consider for MVP. P3 pushout)
-* Move bugs to Bugs milestone. 
-* After triage, Product Team reviews all of the P1/P2 enhancement request items, and:
-* Make into User story (set as an Epic and provide User Story details in preparation for backlog grooming).
-* Assign to MVP backlog as appropriate.
+TBD
 
 ## Sprint Planning
 ### Sprint pre-planning:
-* Build sprint plan based on what is ready (UX/dependencies), priority, and complexity.
-* Add selected user stories to sprint milestone up to capacity.
+TBD
 
 ### During Sprint Planning:
-* Review all stories/bugs assigned to sprint to make sure there are no open questions.
-* Size stories as needed.
-* Create engineering tasks for each story in sprint.
+TBD
 
 ## Backlog Grooming
-* During Backlog Grooming, review and size all user stories assigned to an MVP Backlog that have not been sized.
-
+TBD
 ## During Sprint
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
 * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
