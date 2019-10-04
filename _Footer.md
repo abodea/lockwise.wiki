@@ -1,1 +1,1 @@
-![](http://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/opendesign/files/2019/05/lockwise-vertical.png)
+![](https://rivernetcomputers.com/wp-content/uploads/2019/05/firefox-lockwise.jpg)
